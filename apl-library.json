@@ -1,0 +1,20 @@
+{
+  "name": "aadinspector",
+  "package": "aadinspector",
+  "version": "1.0.0",
+  "title": "مكتبة aadinspector للغة APL",
+  "description": "مكتبة aadinspector للغة APL. كلمات عربية للغة APL تلف حزمة aadinspector.",
+  "entry": "aadinspector_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aadinspector"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aadinspector"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aadinspector"
+}
